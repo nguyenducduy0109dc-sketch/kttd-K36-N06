@@ -1,0 +1,8 @@
+.venv/
+.venv-broken-*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+artifacts/
+assets/
+se-metadata.json
